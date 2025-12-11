@@ -1,0 +1,19 @@
+
+
+/node_modules
+/npm-debug.log
+.env
+
+Archivos de reportes y temporales de pruebas
+
+
+/tests/reports
+
+
+*.html
+*.json
+
+
+.DS_Store
+.vscode/
+.idea/
